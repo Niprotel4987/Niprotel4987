@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  🎓 Estudante de Tecnologia da Informação (UFMS) • 💻 Técnico em Informática • 🚀 Desenvolvedor em formação
+  🎓 Estudante de Tecnologia da Informação (UFMS) 6° semestre • 💻 Técnico em Informática • 🚀 Desenvolvedor em formação
 </p>
 
 ---
