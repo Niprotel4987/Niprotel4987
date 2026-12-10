@@ -9,9 +9,15 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante de Tecnologia da Informação pela UFMS e técnico em informática, com mais de 10 anos de experiência profissional na área logística, incluindo atuação com sistemas corporativos como SAP ERP e WMS.
+Sou estudante de Tecnologia da Informação pela UFMS e formado em técnico em informática, com mais de 10 anos de experiência profissional na área logística, incluindo atuação com sistemas corporativos como SAP ERP e WMS.
 
 Atualmente, estou em transição de carreira para o desenvolvimento de software, unindo conhecimento prático em processos empresariais com estudo e desenvolvimento de soluções tecnológicas. Tenho interesse em criar projetos que resolvam problemas reais, automatizem tarefas e entreguem valor prático.
+
+- 🏢 **Experiência Corporativa:** Atuação na interface entre logística, processos fiscais e sistemas utilizando **SAP Business One** (NF-e de entrada, importação de arquivos digitais e cadastros), **Portal Genesis**, **Excel avançado/compartilhado** (relatórios de guarda, checklists e migração de códigos), **SharePoint/OneDrive**, **Outlook** e **Teams**.
+
+- 🛠️ **Infraestrutura & Resiliência Técnica:** Experiência prática em diagnóstico de hardware/armazenamento, recuperação de dados em volumes comprometidos (`RAW`/CRC), estabilização de ambientes Windows (`NTFS`) e arquitetura segura de backup e versionamento.
+  
+- 🚀 **Foco Técnico:** Desenvolvimento Web/Mobile e Análise de Dados utilizando **VS Code, Android Studio, Java, Python, Flutter/Dart, JavaScript, XAMPP, SQL e Git/GitHub**.
 
 Meu foco atual está em:
 - Python para automação e ferramentas desktop
